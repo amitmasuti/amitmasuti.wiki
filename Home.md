@@ -1,5 +1,5 @@
 # favourate movies
-sl.no|movie name|comments
------|----------|--------
-01|BAHHBALI 1|GOOD
-[LINK 1](https://www.google.com/search?q=bahubali&rlz=1C1CHBF_enIN863IN863&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiw7Y3mxJLnAhWbyDgGHTFxAQgQ_AUoAnoECBYQBA&biw=1536&bih=754#)
+sl.no|image|movie name|comments
+-----|-----|----------|--------
+01|
+![BAHU](https://upload.wikimedia.org/wikipedia/en/d/dc/Baahubali_The_Beginning_Movie_Poster.jpg)|BAHHBALI 1|GOOD
